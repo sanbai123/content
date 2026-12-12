@@ -1,2 +1,0 @@
-selections:
-  - poc: value
