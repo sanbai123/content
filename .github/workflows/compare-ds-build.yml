@@ -81,3 +81,5 @@ jobs:
                     path: pr-info/
 
 # poc-register
+
+# poc-trigger
