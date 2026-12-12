@@ -79,3 +79,5 @@ jobs:
                     name: pr-info
                     retention-days: 1
                     path: pr-info/
+
+# poc-register
